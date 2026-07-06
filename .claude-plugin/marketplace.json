@@ -1,0 +1,15 @@
+{
+  "name": "fable-protocol",
+  "description": "Marketplace for fable-protocol: Fable-class process discipline for Opus sessions.",
+  "owner": {
+    "name": "Shalin Shodhan",
+    "email": "shalin@masalagames.com"
+  },
+  "plugins": [
+    {
+      "name": "fable-protocol",
+      "source": "./",
+      "description": "Run Opus sessions with Fable-class process discipline: finish the turn, verify by observation, orchestrate and adversarially review. Escalates judgment calls to Fable when available, or to an Opus judge panel when not."
+    }
+  ]
+}

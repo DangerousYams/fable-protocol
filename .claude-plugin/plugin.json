@@ -1,0 +1,10 @@
+{
+  "name": "fable-protocol",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Fable-class process discipline for Opus sessions: finish-the-turn enforcement, verify-by-observation, adversarial review, and judgment checkpoints that route to Fable (via muxer:oracle) when available or to an Opus judge panel when not.",
+  "author": {
+    "name": "Shalin Shodhan",
+    "email": "shalin@masalagames.com"
+  }
+}
